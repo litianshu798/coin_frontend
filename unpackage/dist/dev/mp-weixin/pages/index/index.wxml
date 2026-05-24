@@ -1,0 +1,1 @@
+<view class="content"><image class="logo" src="{{a}}"></image><view>{{b}}</view></view>

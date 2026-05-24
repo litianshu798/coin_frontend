@@ -1,0 +1,9 @@
+---
+description: 
+alwaysApply: false
+enabled: true
+updatedAt: 2025-11-18T05:53:57.163Z
+provider: 
+---
+
+When you detect that the user's instructions are primarily in Chinese, ensure that any todo items you create are written entirely in Simplified Chinese.

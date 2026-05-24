@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/homepage/homepage",
+    "pages/homepage/draw",
+    "pages/index/index",
+    "pages/birth/birthpage"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "生肖花钱",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "plugins": {
+    "mini-shop-plugin": {
+      "version": "latest",
+      "provider": "wx34345ae5855f892d"
+    }
+  },
+  "usingComponents": {}
+}

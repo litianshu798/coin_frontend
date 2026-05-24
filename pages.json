@@ -1,0 +1,43 @@
+{
+	"pages": [
+		{
+			"path": "pages/homepage/homepage",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/homepage/draw",
+			"style": {
+				"navigationBarTitleText": "线下求签",
+				"navigationBarBackgroundColor": "#FDF9F4",
+				"navigationBarTextStyle": "black"
+			}
+		},
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/birth/birthpage",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "生肖花钱",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"plugins": {
+		"mini-shop-plugin": {
+			"version": "latest",
+			"provider": "wx34345ae5855f892d"
+		}
+	}
+}
